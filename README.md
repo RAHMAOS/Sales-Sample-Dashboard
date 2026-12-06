@@ -5,7 +5,6 @@ From one flat sales file to a normalized database, an analytical SQL view, and a
 > The data is dummy data, so treat the findings as a demonstration of the method, not as real business results.
 
 ---
-
 ## 🧭 Project Workflow
 
 1. **Normalized the data.** The flat file (91 rows, 11 columns, customer and product details repeated on every line) was split into `Customers`, `Products`, `Orders` and `OrderDetails`. I rejoined the tables and matched the original rows exactly to confirm nothing was lost.
@@ -36,7 +35,7 @@ From one flat sales file to a normalized database, an analytical SQL view, and a
 - **Filters:** region buttons, category, customer, order date
 - **Navigation:** Home (animated welcome page) and Overview
 
-![Welcome page](images/welcome.gif)
+
 
 ## 🗂️ Data Model (Power BI)
 
@@ -67,14 +66,11 @@ ADDCOLUMNS(
 
 ## 🗄️ SQL
 
-- [`sql/01-create-tables.sql`](sql/01-create-tables.sql): normalized tables and keys
-- [`sql/02-customer-summary-view.sql`](sql/02-customer-summary-view.sql): the analytical view (with CTE)
-- [`docs/erd.png`](docs/erd.png): entity-relationship diagram
 
 ## 🎨 Design
 
-- Theme: [`theme/sales-neon-night-theme.json`](theme/sales-neon-night-theme.json)
-- Background (1920 × 1080): [`design/background-1920x1080.png`](design/background-1920x1080.png)
+- Theme: [`theme/sales-neon-night-theme.json`](sales-neon-night-theme.json)
+- Background (1920 × 1080): [`design/background-1920x1080.png`](Sales_background-1920x1080.png)
 
 ## 🚀 How to Open
 

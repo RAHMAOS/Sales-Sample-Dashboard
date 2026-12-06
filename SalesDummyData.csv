@@ -1,0 +1,92 @@
+OrderDetailID,OrderID,ProductID,Quantity,UnitPrice,OrderDate,CustomerID,CustomerName,Region,ProductName,Category
+1,1001,120,5,150,3/16/2025,10,Brady Group,South,Microwave,Home
+2,1002,115,2,60,8/14/2025,3,Schmidt Group,West,Backpack,Clothing
+3,1003,119,2,250,3/23/2025,12,Hebert-Stewart,West,Vacuum Cleaner,Home
+4,1004,111,4,25,9/13/2024,3,Schmidt Group,West,T-Shirt,Clothing
+5,1004,108,1,700,9/13/2024,3,Schmidt Group,West,Camera,Electronics
+6,1004,111,3,25,9/13/2024,3,Schmidt Group,West,T-Shirt,Clothing
+7,1005,108,4,700,2/9/2025,8,"Williams, Singleton and Clark",South,Camera,Electronics
+8,1006,117,4,600,4/6/2025,17,"Henderson, Williams and Oconnor",East,Dining Table,Home
+9,1006,113,3,80,4/6/2025,17,"Henderson, Williams and Oconnor",East,Sneakers,Clothing
+10,1007,104,4,150,2/24/2025,17,"Henderson, Williams and Oconnor",East,Headphones,Electronics
+11,1007,101,4,1200,2/24/2025,17,"Henderson, Williams and Oconnor",East,Laptop,Electronics
+12,1007,107,4,500,2/24/2025,17,"Henderson, Williams and Oconnor",East,Gaming Console,Electronics
+13,1008,113,3,80,4/22/2025,2,Burnett Ltd,West,Sneakers,Clothing
+14,1009,107,1,500,5/13/2025,9,Stone Group,West,Gaming Console,Electronics
+15,1010,115,1,60,2/8/2025,18,"Lin, Flores and Wilson",North,Backpack,Clothing
+16,1011,119,2,250,5/5/2025,17,"Henderson, Williams and Oconnor",East,Vacuum Cleaner,Home
+17,1011,119,5,250,5/5/2025,17,"Henderson, Williams and Oconnor",East,Vacuum Cleaner,Home
+18,1011,116,5,800,5/5/2025,17,"Henderson, Williams and Oconnor",East,Sofa,Home
+19,1012,112,2,40,4/26/2025,6,Ryan PLC,East,Jeans,Clothing
+20,1013,109,1,200,1/16/2025,6,Ryan PLC,East,Printer,Electronics
+21,1014,105,3,250,5/24/2025,20,"Smith, Russell and Fry",North,Smartwatch,Electronics
+22,1015,111,5,25,10/22/2024,14,Nguyen-Harris,North,T-Shirt,Clothing
+23,1015,111,5,25,10/22/2024,14,Nguyen-Harris,North,T-Shirt,Clothing
+24,1016,111,5,25,11/10/2024,6,Ryan PLC,East,T-Shirt,Clothing
+25,1016,117,2,600,11/10/2024,6,Ryan PLC,East,Dining Table,Home
+26,1016,113,5,80,11/10/2024,6,Ryan PLC,East,Sneakers,Clothing
+27,1017,113,4,80,1/23/2025,12,Hebert-Stewart,West,Sneakers,Clothing
+28,1017,110,2,300,1/23/2025,12,Hebert-Stewart,West,Monitor,Electronics
+29,1017,112,2,40,1/23/2025,12,Hebert-Stewart,West,Jeans,Clothing
+30,1018,116,2,800,2/25/2025,8,"Williams, Singleton and Clark",South,Sofa,Home
+31,1018,113,3,80,2/25/2025,8,"Williams, Singleton and Clark",South,Sneakers,Clothing
+32,1018,118,1,400,2/25/2025,8,"Williams, Singleton and Clark",South,Bed Frame,Home
+33,1019,112,2,40,9/12/2024,14,Nguyen-Harris,North,Jeans,Clothing
+34,1019,101,2,1200,9/12/2024,14,Nguyen-Harris,North,Laptop,Electronics
+35,1020,120,1,150,7/18/2025,4,"Poole, Lewis and Sullivan",West,Microwave,Home
+36,1021,117,3,600,2/12/2025,12,Hebert-Stewart,West,Dining Table,Home
+37,1021,101,2,1200,2/12/2025,12,Hebert-Stewart,West,Laptop,Electronics
+38,1022,103,1,600,3/21/2025,18,"Lin, Flores and Wilson",North,Tablet,Electronics
+39,1023,120,1,150,6/20/2025,12,Hebert-Stewart,West,Microwave,Home
+40,1023,107,2,500,6/20/2025,12,Hebert-Stewart,West,Gaming Console,Electronics
+41,1024,115,5,60,8/28/2024,4,"Poole, Lewis and Sullivan",West,Backpack,Clothing
+42,1024,105,2,250,8/28/2024,4,"Poole, Lewis and Sullivan",West,Smartwatch,Electronics
+43,1025,118,1,400,5/19/2025,7,Strong Ltd,East,Bed Frame,Home
+44,1025,108,2,700,5/19/2025,7,Strong Ltd,East,Camera,Electronics
+45,1025,106,3,1000,5/19/2025,7,Strong Ltd,East,TV,Electronics
+46,1026,116,5,800,5/9/2025,6,Ryan PLC,East,Sofa,Home
+47,1027,107,2,500,5/30/2025,1,"Wong, Perez and Vasquez",East,Gaming Console,Electronics
+48,1028,106,2,1000,5/10/2025,4,"Poole, Lewis and Sullivan",West,TV,Electronics
+49,1029,107,3,500,3/8/2025,9,Stone Group,West,Gaming Console,Electronics
+50,1029,110,1,300,3/8/2025,9,Stone Group,West,Monitor,Electronics
+51,1029,106,1,1000,3/8/2025,9,Stone Group,West,TV,Electronics
+52,1030,120,1,150,5/10/2025,18,"Lin, Flores and Wilson",North,Microwave,Home
+53,1030,113,5,80,5/10/2025,18,"Lin, Flores and Wilson",North,Sneakers,Clothing
+54,1031,120,4,150,8/13/2025,14,Nguyen-Harris,North,Microwave,Home
+55,1031,118,2,400,8/13/2025,14,Nguyen-Harris,North,Bed Frame,Home
+56,1032,114,5,120,7/19/2025,2,Burnett Ltd,West,Jacket,Clothing
+57,1032,116,5,800,7/19/2025,2,Burnett Ltd,West,Sofa,Home
+58,1032,110,2,300,7/19/2025,2,Burnett Ltd,West,Monitor,Electronics
+59,1033,118,2,400,3/14/2025,3,Schmidt Group,West,Bed Frame,Home
+60,1034,106,5,1000,12/20/2024,1,"Wong, Perez and Vasquez",East,TV,Electronics
+61,1035,114,1,120,8/2/2025,9,Stone Group,West,Jacket,Clothing
+62,1035,107,2,500,8/2/2025,9,Stone Group,West,Gaming Console,Electronics
+63,1036,117,5,600,7/27/2025,9,Stone Group,West,Dining Table,Home
+64,1036,112,4,40,7/27/2025,9,Stone Group,West,Jeans,Clothing
+65,1036,120,5,150,7/27/2025,9,Stone Group,West,Microwave,Home
+66,1037,115,1,60,2/3/2025,19,Edwards-Anderson,West,Backpack,Clothing
+67,1037,103,1,600,2/3/2025,19,Edwards-Anderson,West,Tablet,Electronics
+68,1037,104,4,150,2/3/2025,19,Edwards-Anderson,West,Headphones,Electronics
+69,1038,102,4,900,8/15/2024,4,"Poole, Lewis and Sullivan",West,Smartphone,Electronics
+70,1038,106,3,1000,8/15/2024,4,"Poole, Lewis and Sullivan",West,TV,Electronics
+71,1039,109,2,200,2/9/2025,4,"Poole, Lewis and Sullivan",West,Printer,Electronics
+72,1040,105,1,250,4/2/2025,8,"Williams, Singleton and Clark",South,Smartwatch,Electronics
+73,1041,114,2,120,10/31/2024,20,"Smith, Russell and Fry",North,Jacket,Clothing
+74,1042,102,2,900,3/7/2025,20,"Smith, Russell and Fry",North,Smartphone,Electronics
+75,1042,112,1,40,3/7/2025,20,"Smith, Russell and Fry",North,Jeans,Clothing
+76,1043,102,4,900,8/20/2024,2,Burnett Ltd,West,Smartphone,Electronics
+77,1043,116,2,800,8/20/2024,2,Burnett Ltd,West,Sofa,Home
+78,1043,115,5,60,8/20/2024,2,Burnett Ltd,West,Backpack,Clothing
+79,1044,105,3,250,10/8/2024,16,Stone-Waters,West,Smartwatch,Electronics
+80,1044,115,4,60,10/8/2024,16,Stone-Waters,West,Backpack,Clothing
+81,1044,115,2,60,10/8/2024,16,Stone-Waters,West,Backpack,Clothing
+82,1045,114,3,120,3/6/2025,7,Strong Ltd,East,Jacket,Clothing
+83,1045,114,4,120,3/6/2025,7,Strong Ltd,East,Jacket,Clothing
+84,1046,113,1,80,1/20/2025,17,"Henderson, Williams and Oconnor",East,Sneakers,Clothing
+85,1047,111,3,25,5/28/2025,17,"Henderson, Williams and Oconnor",East,T-Shirt,Clothing
+86,1048,103,3,600,4/18/2025,6,Ryan PLC,East,Tablet,Electronics
+87,1048,115,2,60,4/18/2025,6,Ryan PLC,East,Backpack,Clothing
+88,1049,118,1,400,12/30/2024,10,Brady Group,South,Bed Frame,Home
+89,1049,107,5,500,12/30/2024,10,Brady Group,South,Gaming Console,Electronics
+90,1049,118,5,400,12/30/2024,10,Brady Group,South,Bed Frame,Home
+91,1050,111,2,25,5/4/2025,11,"Mitchell, Anderson and Nichols",South,T-Shirt,Clothing

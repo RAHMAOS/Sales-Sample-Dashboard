@@ -2,7 +2,7 @@
 
 From one flat sales file to a normalized database, an analytical SQL view, and an interactive Power BI dashboard on **50 orders, 17 customers and 20 products** (Aug 2024 – Aug 2025).
 
-![Dashboard preview](images/dashboard-overview.png)
+![Dashboard preview](Sales Home.png)
 
 > The data is dummy data, so treat the findings as a demonstration of the method, not as real business results.
 
